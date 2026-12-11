@@ -1,0 +1,14 @@
+[project]
+name = "ai-interview-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi[standard]>=0.167.0",
+]
+[tool.fastapi]
+entrypoint = "main:app"
+dependencies = [
+    "fastapi>=0.166.0",
+]
