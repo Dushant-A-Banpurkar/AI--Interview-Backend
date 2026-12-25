@@ -39,3 +39,7 @@ async def login(data:LoginRequest, db:AsyncSession=Depends(get_db)):
     
     token=create_access_token(subject=str(user.id))
     return {"access_token":token,"token_type":"bearer"}
+
+
+async def getme():
+    
