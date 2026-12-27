@@ -43,3 +43,5 @@ async def login(data:LoginRequest, db:AsyncSession=Depends(get_db)):
 
 async def getme():
     
+    
+    
